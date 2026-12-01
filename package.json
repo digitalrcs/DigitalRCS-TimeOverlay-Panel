@@ -1,6 +1,6 @@
 {
   "name": "digitalrcs-timeoverlay-panel",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "scripts": {
     "build": "node scripts/build-with-docs.cjs",
     "dev": "webpack -w -c ./.config/webpack/webpack.config.ts --env development",
