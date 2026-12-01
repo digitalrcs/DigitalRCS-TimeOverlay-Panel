@@ -254,12 +254,12 @@ const PlotBridge = ({
   to,
 }: {
   config: UPlotConfigBuilder;
-  rootRef: React.RefObject<HTMLDivElement>;
+  rootRef: React.RefObject<HTMLDivElement | null>;
   onPlotRect: (rect: PlotRect) => void;
   from: number;
   to: number;
 }) => {
-  const plotRef = useRef<uPlot>();
+  const plotRef = useRef<uPlot | undefined>(undefined);
   useLayoutEffect(() => {
     const update = (plot: uPlot) => {
       plotRef.current = plot;
@@ -485,12 +485,12 @@ export const TimeOverlayPanel: React.FC<Props> = ({
   const styles = useStyles2(getStyles);
   const rootRef = useRef<HTMLDivElement>(null);
   const plotRef = useRef<HTMLDivElement>(null);
-  const interactionRef = useRef<Interaction>();
+  const interactionRef = useRef<Interaction | undefined>(undefined);
   const baselineRangeRef = useRef<NumericTimeRange>({
     from: timeRange.from.valueOf(),
     to: timeRange.to.valueOf(),
   });
-  const requestedRangeRef = useRef<NumericTimeRange>();
+  const requestedRangeRef = useRef<NumericTimeRange | undefined>(undefined);
   const panelOnly = options.zoomMode !== 'dashboard';
   const dashboardFrom = timeRange.from.valueOf();
   const dashboardTo = Math.max(dashboardFrom + 1, timeRange.to.valueOf());
