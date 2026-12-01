@@ -219,3 +219,7 @@ Do not commit Grafana access-policy tokens, administrator passwords, internal UR
 - Grafana `12.3.0` or later
 - Frontend-only panel plugin; no platform-specific backend binary is required
 - A time field and at least one numeric field in the returned data frame
+
+## Versioned documentation
+
+Read the [plugin documentation](catalog-docs/index.md). To preview or maintain it, follow the [documentation maintenance guide](catalog-docs/README.md).

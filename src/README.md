@@ -122,3 +122,8 @@ For images and PDF reports, use your Grafana instance's configured rendering or 
 - [Panel configuration](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/wiki/Panel-Configuration)
 - [Project documentation](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel#readme) for installation, deployment, and development
 - [DigitalRCS](https://www.digitalrcs.com)
+
+
+## Versioned user guide
+
+Read the [multi-page documentation](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/docs/multi-page-documentation/catalog-docs) for configuration, supported workflows, and troubleshooting.

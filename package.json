@@ -2,7 +2,7 @@
   "name": "digitalrcs-timeoverlay-panel",
   "version": "1.2.0",
   "scripts": {
-    "build": "webpack -c ./.config/webpack/webpack.config.ts --env production",
+    "build": "webpack -c ./.config/webpack/webpack.config.ts --env production && npm run docs:build && npm run docs:validate:dist",
     "dev": "webpack -w -c ./.config/webpack/webpack.config.ts --env development",
     "test": "jest --watch --onlyChanged",
     "test:ci": "jest --passWithNoTests --maxWorkers 4",
@@ -11,7 +11,11 @@
     "lint:fix": "npm run lint -- --fix && prettier --write --list-different .",
     "e2e": "playwright test",
     "server": "docker compose up --build",
-    "sign": "sign-plugin"
+    "sign": "sign-plugin",
+    "docs:serve": "plugin-docs-cli serve --port 3101 --reload",
+    "docs:validate": "plugin-docs-cli validate",
+    "docs:build": "plugin-docs-cli build",
+    "docs:validate:dist": "plugin-docs-cli validate --dist"
   },
   "author": "DigitalRCS",
   "homepage": "https://www.digitalrcs.com",
@@ -69,7 +73,8 @@
     "webpack-cli": "^6.0.0",
     "webpack-livereload-plugin": "^3.0.2",
     "webpack-subresource-integrity": "^5.1.0",
-    "webpack-virtual-modules": "^0.6.2"
+    "webpack-virtual-modules": "^0.6.2",
+    "@grafana/plugin-docs-cli": "^1.1.0"
   },
   "engines": {
     "node": ">=22"
