@@ -2,6 +2,7 @@
 
 ## 1.2.1 - 2026-12-01
 
+- Patch websocket-driver and websocket-extensions development dependencies for newly indexed security advisories.
 - Add versioned multi-page documentation, previews, and build-time validation.
 - Align the development SDK with Grafana 13.3.2 and React 19 types, including explicit nullable and optional refs. Keep the Grafana 12.3 minimum and validate existing zoom and overlay behavior across the supported browser-test matrix.
 
