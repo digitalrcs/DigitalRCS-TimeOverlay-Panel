@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add versioned multi-page documentation, previews, and build-time validation.
+- Align the development SDK with Grafana 13.3.2 and React 19 types, including explicit nullable and optional refs. Keep the Grafana 12.3 minimum and validate existing zoom and overlay behavior across the supported browser-test matrix.
+
 ## 1.2.0 - 2026-10-02
 
 - Updated vulnerable dependencies, clearing all high and low npm audit findings. Scoped overrides patch basic-ftp and Moment; remaining upstream Grafana Router findings are documented in docs/DEPENDENCY-REVIEW.md.
